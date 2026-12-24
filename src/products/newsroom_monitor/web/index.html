@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsroom monitor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="desk.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Newsroom monitor</strong>
+  <nav aria-label="Main"><a href="#stories">Stories</a><a href="#search">Search</a><a href="#briefings">Briefings</a><a href="#sources">Sources</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="stories-view" class="two" hidden>
+  <aside aria-label="Stories">
+    <button id="refresh" type="button" class="main">Read feeds now</button>
+    <label class="filter">Show <select id="view"><option value="active">Active</option><option value="followed">Followed</option><option value="archived">Archived</option></select></label>
+    <input id="filter" type="search" maxlength="200" aria-label="Filter stories by text" placeholder="Filter by text">
+    <ul id="stories" class="picks"></ul>
+    <button id="more-stories" type="button" hidden>Show more</button>
+  </aside>
+  <section id="story" class="sheet" tabindex="-1" aria-label="Story"></section>
+</main>
+<main id="search-view" class="page" hidden>
+  <h1>Search every item</h1>
+  <form id="search" class="row"><input name="q" type="search" required maxlength="300" aria-label="Search" placeholder="Warehouse fire"><button class="main">Search</button></form>
+  <p class="soft">Finds the same words, and items with a similar meaning.</p>
+  <div id="hits"></div>
+</main>
+<main id="briefings-view" class="two" hidden>
+  <aside aria-label="Briefings">
+    <form id="brief-form">
+      <label>Hours to cover, back from the newest item <input name="hours" type="number" min="1" max="8760" value="24" required></label>
+      <label class="tick"><input name="use_ai" type="checkbox"> Add summaries by AI. This sends the items to Anthropic.</label>
+      <button class="main">Write briefing</button>
+    </form>
+    <ul id="briefings" class="picks"></ul>
+    <button id="more-briefings" type="button" hidden>Show older</button>
+  </aside>
+  <section id="briefing" class="sheet" tabindex="-1" aria-label="Briefing"></section>
+</main>
+<main id="sources-view" class="page" hidden>
+  <h1>Sources</h1>
+  <form id="follow" class="row"><input name="url" type="url" required maxlength="2000" aria-label="Feed address" placeholder="https://news.example/feed.xml"><button class="main">Follow feed</button></form>
+  <p class="soft">RSS and Atom feeds on the public internet. They are read every 30 minutes. When your desk is full, the oldest stories that you do not follow make room for new ones.</p>
+  <div class="row"><label class="file">Add saved feed files <input id="files" type="file" multiple accept=".xml,.rss,.atom"></label><button id="sample" type="button">Add example news</button></div>
+  <div id="sources"></div>
+  <h2>Watch list</h2>
+  <p class="soft">Stories that contain a watched term move up.</p>
+  <form id="watch-form" class="row"><input name="term" required minlength="2" maxlength="100" aria-label="Name, place or topic" placeholder="Name, place or topic"><button>Watch</button></form>
+  <ul id="watch" class="plain"></ul>
+</main>
+</body>
+</html>
