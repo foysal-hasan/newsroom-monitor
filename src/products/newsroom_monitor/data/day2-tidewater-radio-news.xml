@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample feed. The outlet, people, places and events are invented. -->
+<rss version="2.0"><channel>
+  <title>Tidewater Radio News</title>
+  <link>https://tidewater-radio-news.example/</link>
+  <item>
+    <guid isPermaLink="false">t3</guid>
+    <title>Warehouse fire: police hold man</title>
+    <link>https://tidewater-radio-news.example/t3</link>
+    <pubDate>Tue, 05 May 2026 09:10:00 +0000</pubDate>
+    <description>&lt;p&gt;Police are holding a man over the Quay Road warehouse fire at Dunmore. Three people were injured, hospital staff said.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <guid isPermaLink="false">t4</guid>
+    <title>Wind warning: harbour boats told to stay in</title>
+    <link>https://tidewater-radio-news.example/t4</link>
+    <pubDate>Tue, 05 May 2026 18:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Boats on the northern coast should stay in harbour on Wednesday, forecasters said. The storm warning now covers winds of 110 kilometres an hour.&lt;/p&gt;</description>
+  </item>
+</channel></rss>

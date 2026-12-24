@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample feed. The outlet, people, places and events are invented. -->
+<rss version="2.0"><channel>
+  <title>Lathen Harbour Post</title>
+  <link>https://lathen-harbour-post.example/</link>
+  <item>
+    <guid isPermaLink="false">h4</guid>
+    <title>Man arrested over Dunmore warehouse fire</title>
+    <link>https://lathen-harbour-post.example/h4</link>
+    <pubDate>Tue, 05 May 2026 08:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Police arrested a man over the fire at the Dunmore warehouse on Quay Road. Inspector Lena Orrick said two people were injured. Residents of 20 homes have returned.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <guid isPermaLink="false">h5</guid>
+    <title>Council rejects ferry fares rise</title>
+    <link>https://lathen-harbour-post.example/h5</link>
+    <pubDate>Tue, 05 May 2026 19:30:00 +0000</pubDate>
+    <description>&lt;p&gt;Port Lathen council rejected the plan to raise ferry fares by 8%. Councillors voted 9 to 6 against the fares plan. Operator Bluewake said it may cut sailings.&lt;/p&gt;</description>
+  </item>
+</channel></rss>

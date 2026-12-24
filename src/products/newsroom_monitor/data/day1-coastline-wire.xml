@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample feed. The outlet, people, places and events are invented. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Coastline Wire</title>
+  <id>https://coastline-wire.example/</id>
+  <entry>
+    <id>c1</id>
+    <title>Warehouse fire in Port Lathen</title>
+    <link href="https://coastline-wire.example/c1"/>
+    <updated>2026-05-04T08:20:00Z</updated>
+    <summary>A fire broke out at the Dunmore warehouse on Quay Road early on Monday. Firefighters evacuated 20 homes nearby. No one was injured, the Port Lathen fire service said.</summary>
+  </entry>
+  <entry>
+    <id>c2</id>
+    <title>Storm warning for northern coast</title>
+    <link href="https://coastline-wire.example/c2"/>
+    <updated>2026-05-04T12:00:00Z</updated>
+    <summary>Forecasters warned of winds of 90 kilometres an hour on the northern coast on Wednesday. Small boats should stay in harbour.</summary>
+  </entry>
+</feed>

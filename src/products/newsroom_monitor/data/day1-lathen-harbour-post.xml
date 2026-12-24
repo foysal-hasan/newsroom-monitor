@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample feed. The outlet, people, places and events are invented. -->
+<rss version="2.0"><channel>
+  <title>Lathen Harbour Post</title>
+  <link>https://lathen-harbour-post.example/</link>
+  <item>
+    <guid isPermaLink="false">h1</guid>
+    <title>Fire breaks out at Dunmore warehouse in Port Lathen</title>
+    <link>https://lathen-harbour-post.example/h1</link>
+    <pubDate>Mon, 04 May 2026 06:10:00 +0000</pubDate>
+    <description>&lt;p&gt;A fire broke out at the Dunmore warehouse on Quay Road early on Monday. Firefighters evacuated 20 homes nearby. No one was injured, the Port Lathen fire service said.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <guid isPermaLink="false">h2</guid>
+    <title>Council to vote on ferry fares</title>
+    <link>https://lathen-harbour-post.example/h2</link>
+    <pubDate>Mon, 04 May 2026 09:30:00 +0000</pubDate>
+    <description>&lt;p&gt;Port Lathen council will vote on Tuesday on a plan to raise ferry fares by 8%. The harbour ferry carries 3,000 passengers a day.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <guid isPermaLink="false">h3</guid>
+    <title>School chess team wins regional title</title>
+    <link>https://lathen-harbour-post.example/h3</link>
+    <pubDate>Mon, 04 May 2026 11:00:00 +0000</pubDate>
+    <description>&lt;p&gt;The chess team from Alder Lane School won the regional title on Sunday. It is the first win for the school.&lt;/p&gt;</description>
+  </item>
+</channel></rss>

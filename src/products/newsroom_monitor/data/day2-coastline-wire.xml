@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic sample feed. The outlet, people, places and events are invented. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Coastline Wire</title>
+  <id>https://coastline-wire.example/</id>
+  <entry>
+    <id>c3</id>
+    <title>Ferry operator may cut sailings after fares vote</title>
+    <link href="https://coastline-wire.example/c3"/>
+    <updated>2026-05-05T20:15:00Z</updated>
+    <summary>Bluewake may cut ferry sailings after Port Lathen council rejected a fares rise. The company lost $2 million last year.</summary>
+  </entry>
+</feed>
