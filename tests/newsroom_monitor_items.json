@@ -1,0 +1,285 @@
+{
+ "_note": "Synthetic. All places, people and outlets are invented. 'story' is the correct group. 'develops' says whether an item adds a new fact to its story (null for the first item). Written before the first evaluation run.",
+ "items": [
+  {
+   "story": "bridge",
+   "source": "Vale Courier",
+   "hour": 0,
+   "develops": null,
+   "title": "Footbridge collapses in Merrin park",
+   "summary": "A wooden footbridge collapsed over the Sorrel stream in Merrin park on Saturday. Two people were injured."
+  },
+  {
+   "story": "bridge",
+   "source": "Inland Wire",
+   "hour": 2,
+   "develops": false,
+   "title": "Bridge collapse in park injures two",
+   "summary": "Two people were injured when a footbridge collapsed over the Sorrel stream in Merrin park."
+  },
+  {
+   "story": "bridge",
+   "source": "Radio Merrin",
+   "hour": 6,
+   "develops": true,
+   "title": "Footbridge collapse: five hurt",
+   "summary": "Five people were injured when the Merrin park footbridge fell into the Sorrel stream, hospital staff said."
+  },
+  {
+   "story": "bridge",
+   "source": "Vale Courier",
+   "hour": 26,
+   "develops": true,
+   "title": "Park footbridge had failed inspection",
+   "summary": "The footbridge that collapsed in Merrin park failed an inspection in March, engineer Tomas Reuil said."
+  },
+  {
+   "story": "bridge",
+   "source": "Radio Merrin",
+   "hour": 50,
+   "develops": true,
+   "title": "Parks chief suspended after footbridge collapse",
+   "summary": "The council suspended its parks chief after the Merrin footbridge collapse."
+  },
+  {
+   "story": "hospital",
+   "source": "Radio Merrin",
+   "hour": 1,
+   "develops": null,
+   "title": "Nurses vote on strike at Greywell hospital",
+   "summary": "Nurses at Greywell hospital will vote on a strike over night shift pay. The union has 640 members."
+  },
+  {
+   "story": "hospital",
+   "source": "Vale Courier",
+   "hour": 3,
+   "develops": false,
+   "title": "Greywell hospital nurses to vote on strike action",
+   "summary": "A union for nurses at Greywell hospital said its members will vote on a strike over night shift pay."
+  },
+  {
+   "story": "hospital",
+   "source": "Inland Wire",
+   "hour": 30,
+   "develops": true,
+   "title": "Greywell nurses back strike",
+   "summary": "Nurses at Greywell hospital backed a strike over pay. The union said 88% voted in favour."
+  },
+  {
+   "story": "hospital",
+   "source": "Radio Merrin",
+   "hour": 54,
+   "develops": true,
+   "title": "Greywell nurses' strike postponed",
+   "summary": "The nurses' strike at Greywell hospital was postponed after the hospital made a new pay offer."
+  },
+  {
+   "story": "water",
+   "source": "Inland Wire",
+   "hour": 4,
+   "develops": null,
+   "title": "Boil water notice for Tarrow",
+   "summary": "People in Tarrow must boil tap water after tests found bacteria in the supply, the water company said."
+  },
+  {
+   "story": "water",
+   "source": "Radio Merrin",
+   "hour": 5,
+   "develops": false,
+   "title": "Tarrow told to boil tap water",
+   "summary": "Bacteria were found in the tap water in Tarrow. The water company told people to boil it."
+  },
+  {
+   "story": "water",
+   "source": "Vale Courier",
+   "hour": 9,
+   "develops": true,
+   "title": "Tarrow schools shut over tap water",
+   "summary": "Three schools in Tarrow closed because of bacteria in the tap water."
+  },
+  {
+   "story": "water",
+   "source": "Inland Wire",
+   "hour": 60,
+   "develops": true,
+   "title": "Tarrow tap water safe again",
+   "summary": "The boil water notice in Tarrow was lifted after new tests of the tap water were clear."
+  },
+  {
+   "story": "mayor",
+   "source": "Vale Courier",
+   "hour": 7,
+   "develops": null,
+   "title": "Mayor of Coldmere faces questions on expenses",
+   "summary": "Coldmere mayor Edda Voss faces questions over travel expenses of $18,000."
+  },
+  {
+   "story": "mayor",
+   "source": "Inland Wire",
+   "hour": 10,
+   "develops": false,
+   "title": "Coldmere mayor questioned over expenses",
+   "summary": "Edda Voss, mayor of Coldmere, faces questions about $18,000 of travel expenses."
+  },
+  {
+   "story": "mayor",
+   "source": "Vale Courier",
+   "hour": 33,
+   "develops": true,
+   "title": "Coldmere mayor resigns over expenses",
+   "summary": "Mayor Edda Voss resigned over her travel expenses. Deputy Karl Immer takes over in Coldmere."
+  },
+  {
+   "story": "mayor",
+   "source": "Radio Merrin",
+   "hour": 34,
+   "develops": true,
+   "title": "Voss quits as Coldmere mayor",
+   "summary": "Edda Voss resigned as mayor of Coldmere. She will repay $11,000 of expenses."
+  },
+  {
+   "story": "factory",
+   "source": "Inland Wire",
+   "hour": 12,
+   "develops": null,
+   "title": "Norvane plant to cut jobs",
+   "summary": "The Norvane pump factory in Ostwick plans to cut 120 jobs this year."
+  },
+  {
+   "story": "factory",
+   "source": "Radio Merrin",
+   "hour": 13,
+   "develops": false,
+   "title": "Job cuts at Norvane pump factory",
+   "summary": "Norvane plans to cut 120 jobs at its pump factory in Ostwick."
+  },
+  {
+   "story": "factory",
+   "source": "Vale Courier",
+   "hour": 40,
+   "develops": true,
+   "title": "Norvane factory cuts rise to 200 jobs",
+   "summary": "Norvane now plans to cut 200 jobs at its Ostwick pump factory."
+  },
+  {
+   "story": "factory",
+   "source": "Inland Wire",
+   "hour": 70,
+   "develops": true,
+   "title": "Unions sue Norvane over factory job cuts",
+   "summary": "Two unions sued Norvane over the job cuts at the Ostwick pump factory."
+  },
+  {
+   "story": "hiker",
+   "source": "Radio Merrin",
+   "hour": 15,
+   "develops": null,
+   "title": "Search for hiker on Mount Senna",
+   "summary": "Rescue teams are searching for a hiker on Mount Senna. The man left the Pine Hut on Friday."
+  },
+  {
+   "story": "hiker",
+   "source": "Vale Courier",
+   "hour": 17,
+   "develops": false,
+   "title": "Hiker search on Mount Senna",
+   "summary": "Teams searched Mount Senna for a hiker who left the Pine Hut on Friday."
+  },
+  {
+   "story": "hiker",
+   "source": "Inland Wire",
+   "hour": 28,
+   "develops": true,
+   "title": "Missing Mount Senna hiker found alive",
+   "summary": "A hiker was found alive on Mount Senna after two nights. A helicopter took him to hospital."
+  },
+  {
+   "story": "train",
+   "source": "Vale Courier",
+   "hour": 20,
+   "develops": null,
+   "title": "Freight train derails near Ostwick",
+   "summary": "A freight train derailed near Ostwick. Four wagons left the track and the line is blocked."
+  },
+  {
+   "story": "train",
+   "source": "Inland Wire",
+   "hour": 21,
+   "develops": false,
+   "title": "Train derailment blocks line at Ostwick",
+   "summary": "The line near Ostwick is blocked after a freight train derailed. Four wagons left the track."
+  },
+  {
+   "story": "train",
+   "source": "Radio Merrin",
+   "hour": 44,
+   "develops": true,
+   "title": "Ostwick line reopens after derailment",
+   "summary": "The railway line near Ostwick reopened a day after a freight train derailed."
+  },
+  {
+   "story": "busstrike",
+   "source": "Radio Merrin",
+   "hour": 22,
+   "develops": null,
+   "title": "Bus drivers in Tarrow plan strike",
+   "summary": "Bus drivers in Tarrow plan a strike next week over rosters."
+  },
+  {
+   "story": "busstrike",
+   "source": "Vale Courier",
+   "hour": 45,
+   "develops": true,
+   "title": "Tarrow bus strike called off",
+   "summary": "The bus drivers' strike in Tarrow was cancelled after talks about rosters."
+  },
+  {
+   "story": "bridgepaint",
+   "source": "Vale Courier",
+   "hour": 36,
+   "develops": null,
+   "title": "Railway bridge repainting starts in Coldmere",
+   "summary": "Painting of the old railway bridge in Coldmere starts on Monday and lasts six weeks."
+  },
+  {
+   "story": "hospitalwing",
+   "source": "Inland Wire",
+   "hour": 37,
+   "develops": null,
+   "title": "Children's wing opens at Greywell hospital",
+   "summary": "Greywell hospital opened a new children's wing with 24 beds."
+  },
+  {
+   "story": "market",
+   "source": "Radio Merrin",
+   "hour": 48,
+   "develops": null,
+   "title": "Night market returns to Merrin",
+   "summary": "The Merrin night market returns on Thursday with 50 stalls."
+  },
+  {
+   "story": "library",
+   "source": "Vale Courier",
+   "hour": 52,
+   "develops": null,
+   "title": "Library adds seed exchange",
+   "summary": "Vale library lets visitors swap garden seeds from this week."
+  },
+  {
+   "story": "weather",
+   "source": "Inland Wire",
+   "hour": 55,
+   "develops": null,
+   "title": "Heavy rain expected in Vale",
+   "summary": "Forecasters expect 40 millimetres of rain across Vale on Wednesday."
+  },
+  {
+   "story": "weather",
+   "source": "Radio Merrin",
+   "hour": 58,
+   "develops": true,
+   "title": "Flood alert in Vale as rain forecast rises",
+   "summary": "A flood alert was issued for Vale. Forecasters now expect 70 millimetres of rain."
+  }
+ ]
+}
